@@ -1,0 +1,8 @@
+target/
+*.class
+*.jar
+!*-deploy.jar
+.idea/
+*.iml
+.DS_Store
+*.log
